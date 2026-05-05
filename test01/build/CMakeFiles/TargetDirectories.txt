@@ -1,0 +1,3 @@
+/Users/thy/Desktop/tencent/env_test_C++/test01/build/CMakeFiles/EnvTestCpp.dir
+/Users/thy/Desktop/tencent/env_test_C++/test01/build/CMakeFiles/edit_cache.dir
+/Users/thy/Desktop/tencent/env_test_C++/test01/build/CMakeFiles/rebuild_cache.dir

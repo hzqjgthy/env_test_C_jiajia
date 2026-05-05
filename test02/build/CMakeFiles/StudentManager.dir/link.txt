@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/StudentManager.dir/src/main.cpp.o CMakeFiles/StudentManager.dir/src/student.cpp.o CMakeFiles/StudentManager.dir/src/student_manager.cpp.o -o StudentManager
